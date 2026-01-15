@@ -116,7 +116,7 @@
 
         .dropdown-content a:hover {
             background-color: #575757;
-            border-radius: 5px;
+            border-radius: 6px;
         }
 
         .dropdown:hover .dropdown-content {
