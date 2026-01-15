@@ -116,7 +116,7 @@
 
         .dropdown-content a:hover {
             background-color: #575757;
-            border-radius: 6px;
+            border-radius: 5px;
         }
 
         .dropdown:hover .dropdown-content {
@@ -189,7 +189,7 @@
                 <AnonymousTemplate>
                     <div class="right-nav">
                         <a runat="server" href="~/Account/Register">Register</a>
-                        <a runat="server" href="~/Account/Login">Log in</a>
+                        <a runat="server" href="~/Account/Login">Log  in</a>
                     </div>
                 </AnonymousTemplate>
                 <LoggedInTemplate>
